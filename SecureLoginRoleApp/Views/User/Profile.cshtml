@@ -1,0 +1,10 @@
+﻿<h2>User Profile</h2>
+<p>Welcome, User! Here is your profile information.</p>
+
+<ul>
+    <li><strong>Username:</strong> @ViewBag.Username</li>
+    <li><strong>Email:</strong> @ViewBag.Email</li>
+    <li><strong>Roles:</strong> @string.Join(", ", ViewBag.Roles)</li>
+</ul>
+
+<p><a asp-controller="Account" asp-action="Logout">Logout</a></p>
